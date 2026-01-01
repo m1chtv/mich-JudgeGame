@@ -4,7 +4,7 @@ const path = require("path");
 
 const TOKEN =
   process.env.TELEGRAM_BOT_TOKEN ||
-  "8316616296:AAG5aEPsZQqyEhcWCfz-jEKH8VPslcrP54s";
+  "bot token";
 const bot = new TelegramBot(TOKEN, {
   polling: {
     interval: 300,
@@ -1726,4 +1726,5 @@ process.on("SIGTERM", () => {
 });
 
 log("=== Bot Started ===");
+
 // log(`Loaded ${Object.keys(games).length} games from storage`);
